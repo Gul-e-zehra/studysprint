@@ -53,7 +53,7 @@ StudySprint/
 │
 ├── docs/
 │   ├── flowchart.png
-│   └── screenshots/
+│   └── sample-output.md
 │
 └── tests/
     └── test-cases.md
