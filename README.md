@@ -50,7 +50,6 @@ StudySprint/
 ├── main.cpp
 ├── StudySprint_Report.pdf
 ├── README.md
-├── AI_DISCLOSURE.md
 │
 ├── docs/
 │   ├── flowchart.png
