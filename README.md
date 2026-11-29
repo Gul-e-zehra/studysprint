@@ -52,7 +52,7 @@ StudySprint/
 ├── README.md
 │
 ├── docs/
-│   ├── flowchart.png
+│   ├── flowchart.md
 │   └── sample-output.md
 │
 └── tests/
