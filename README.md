@@ -51,12 +51,19 @@ StudySprint/
 ├── StudySprint_Report.pdf
 ├── README.md
 │
-├── docs/
-│   ├── flowchart.md
-│   └── sample-output.md
-│
+docs/
+├── flowchart.png
+└── screenshots/
+    ├── screenshot1.png
+    ├── screenshot2.png
+    ├── screenshot3.png
+    ├── screenshot4.png
+    ├── screenshot5.png
+    ├── screenshot6.png
+    └── screenshot7.png
 └── tests/
-    └── test-cases.md
+    ├── test-cases.md
+    └── AI_DISCLOSURE.md
 ```
 
 ## Limitations
